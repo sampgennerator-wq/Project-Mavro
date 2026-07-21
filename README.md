@@ -1,17 +1,19 @@
-# PescuitSH — documente legale (Livrare)
+# PescuitSH — documente legale (.md)
 
-Conținut gata de publicat pe [pescuitsh.ro](https://pescuitsh.ro) pentru politica de **Livrare, anulare și retur** (cerință Netopia + protecție față de acuzații privind țepele dintre utilizatori).
+Documente **Markdown** gata de lipit în Admin pe [pescuitsh.ro](https://pescuitsh.ro).
 
-## Fișiere
+## Fișiere (folder `legal/`)
 
-Vezi folderul [`legal/`](./legal/):
+| Fișier | Pentru |
+|--------|--------|
+| [`termeni-si-conditii.md`](legal/termeni-si-conditii.md) | Termeni — marketplace + exonerare + Netopia |
+| [`livrare.md`](legal/livrare.md) | Livrare / anulare / retur + cele 3 pachete |
+| [`confidentialitate.md`](legal/confidentialitate.md) | Confidențialitate |
+| [`politica-cookies.md`](legal/politica-cookies.md) | Cookies |
+| [`politica-gdpr.md`](legal/politica-gdpr.md) | GDPR |
+| [`GHID-PUBLICARE.md`](legal/GHID-PUBLICARE.md) | Pași de publicare |
 
-- [`legal/livrare.html`](./legal/livrare.html) — HTML pentru Admin
-- [`legal/livrare.md`](./legal/livrare.md) — variantă markdown
-- [`legal/termeni-adaugare-livrare.html`](./legal/termeni-adaugare-livrare.html) — fragment pentru Termeni
-- [`legal/GHID-PUBLICARE.md`](./legal/GHID-PUBLICARE.md) — pași de publicare + checklist Netopia
+## Pe scurt
 
-## Ideea pe scurt
-
-PescuitSH = marketplace tip OLX (pescuit / camping etc.): **nu livrează produse**.  
-Netopia = doar pentru **pachete digitale de promovare anunțuri**, livrate prin activare în cont.
+- PescuitSH = marketplace tip OLX → **nu livrează / nu își asumă comenzile de produse între useri**
+- Netopia = doar **Basic (14,99) / Plus (29,99) / Pro (39,99)** — livrare digitală în cont

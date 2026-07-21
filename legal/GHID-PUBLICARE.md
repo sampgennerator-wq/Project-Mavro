@@ -1,65 +1,55 @@
-# Cum publici pagina „Livrare” pe PescuitSH
+# Cum copiezi documentele în Admin
 
-## De ce ai nevoie de ea
+Toate fișierele sunt **doar Markdown (.md)** — le deschizi, selectezi tot (fără acest ghid) și lipești în Admin → Pagini de conținut.
 
-Netopia Payments cere pe site, printre altele:
+## Mapare rapidă
 
-1. Termeni și condiții (inclusiv modalități de plată)
-2. **Politică de livrare** a produselor/serviciilor
-3. **Politică de retur / anulare**
-4. Confidențialitate / GDPR
+| Fișier | Secțiune Admin | Rută pe site (orientativ) |
+|--------|----------------|---------------------------|
+| `termeni-si-conditii.md` | Termeni și condiții (`terms`) | `/termeni-si-conditii` |
+| `livrare.md` | **Livrare** — vezi nota de mai jos | `/livrare` (de adăugat) |
+| `confidentialitate.md` | Confidențialitate (`privacy`) | `/confidentialitate` |
+| `politica-cookies.md` | Politica cookies (`cookies`) | `/politica-cookies` |
+| `politica-gdpr.md` | GDPR (`gdpr`) | `/politica-gdpr` |
 
-Fișierele din acest folder acoperă punctele 2–3 într-un singur document, adaptat modelului tău (marketplace tip OLX + plăți Netopia doar pentru promovări).
+## Despre pagina Livrare
 
-## Conținut gata de folosit
+În Admin există acum: terms, privacy, cookies, gdpr, advertising, contact_info — **nu există încă cheia `delivery`**.
 
-| Fișier | Rol |
-|--------|-----|
-| `livrare.html` | De lipit în Admin → Pagini de conținut (HTML) |
-| `livrare.md` | Variantă lizibilă / backup |
-| `termeni-adaugare-livrare.html` | Paragraf de adăugat în Termeni (secțiune responsabilitate / livrare) |
+**Opțiunea recomandată:** adaugă în aplicație pagina `delivery` / ruta `livrare` + link în footer, apoi lipești `livrare.md`.
 
-## Publicare în Admin (recomandat)
+**Opțiunea rapidă (Netopia):** lipești tot conținutul din `livrare.md` **la finalul** Termenilor (după ce ai lipit `termeni-si-conditii.md`), sau creezi o pagină custom dacă panoul îți permite.
 
-În panoul actual există chei fixe: `terms`, `privacy`, `cookies`, `gdpr`, `advertising`, `contact_info` — **nu există încă `delivery`**.
+## Înainte de publicare — completează
 
-### Varianta A — rapidă (suficientă pentru Netopia)
+În Termeni / Confidențialitate / GDPR apar locuri `[completați]`:
 
-1. Deschide **Admin → Pagini de conținut → Termeni și condiții**
-2. La finalul conținutului (sau după secțiunea Responsabilitate), lipește și conținutul din `livrare.html` **sau** adaugă măcar blocul din `termeni-adaugare-livrare.html` + un link intern „vezi detalii”
-3. Ideal: creează totuși o pagină publică separată `/livrare` (Varianta B) — Netopia vrea politică de livrare vizibilă
+- Nr. Reg. Com.
+- Adresa sediului
+- Telefonul firmei
 
-### Varianta B — profesionistă (recomandată)
+Fără acestea, Netopia / ANPC pot cere completări.
 
-În codul aplicației (ruta + ContentPage):
+## Checklist Netopia
 
-1. Adaugă în lista de pagini admin: `{ key: "delivery", title: "Livrare", icon: "📦" }`
-2. Adaugă rută publică: `livrare` → același component ca Termeni, cu `pageKey: "delivery"`
-3. Default title: `Livrare, anulare și retur`
-4. Default content: conținutul din `livrare.html`
-5. Link în footer, lângă Termeni / Confidențialitate / Cookies
-6. În Admin, creează/editează pagina `delivery` și lipește HTML-ul
+- [ ] Termeni actualizați (rol marketplace clar + Netopia + pachete)
+- [ ] Livrare + anulare/retur publicate și linkuite
+- [ ] Confidențialitate + cookies + GDPR
+- [ ] Date firmă în footer (ELEM COMPANY SRL, CUI 20443584 + Reg. Com. + adresă)
+- [ ] Badge Netopia + ANPC/SAL
+- [ ] Prețuri Basic / Plus / Pro vizibile înainte de plată
+- [ ] Bifă acceptare termeni la checkout promovare (recomandat)
 
-### Meta description sugerată
+## Cele 3 pachete (referință)
 
-```text
-Cum funcționează livrarea pe PescuitSH: marketplace între utilizatori (fără livrare de produse de către platformă) și livrarea digitală a pachetelor de promovare plătite prin Netopia Payments.
-```
+| Pachet | Preț | Zile | Actualizări |
+|--------|------|------|-------------|
+| Basic | 14,99 RON | 7 | 1 |
+| Plus | 29,99 RON | 15 | 3 |
+| Pro | 39,99 RON | 30 | 9 |
 
-## Checklist Netopia (footer + pagini)
+Dacă schimbi prețurile în Admin, actualizează și textul din `livrare.md` / Termeni sau păstrează formularea „cele afișate la checkout” (deja inclusă).
 
-- [ ] Termeni și condiții (actualizați, cu mențiune Netopia + livrare)
-- [ ] Pagina Livrare / Anulare / Retur publică și linkuită
-- [ ] Confidențialitate + cookies / GDPR
-- [ ] Date firmă în footer: ELEM COMPANY SRL, CUI 20443584 (+ Reg. Com. și adresă când le completezi)
-- [ ] Badge Netopia + ANPC / SAL (deja pregătite în footer)
-- [ ] Prețuri pachete promovare vizibile înainte de plată
-- [ ] Bifă acceptare termeni la checkout promovare (recomandat Netopia)
+## Notă importantă
 
-## Mesaj scurt pentru utilizatori (poți pune și pe pagina de promovare)
-
-> PescuitSH nu vinde și nu livrează produsele din anunțuri. Tranzacțiile sunt între utilizatori. Plata cu cardul (Netopia) este doar pentru pachetele digitale de promovare a anunțurilor; după confirmarea plății, promovarea se activează electronic în cont.
-
-## Notă
-
-Textul este redactat pe baza funcționării reale a site-ului (marketplace + Netopia pentru promovări). Nu înlocuiește consultanță juridică; dacă ai avocat, merită o privire rapidă înainte de publicare (mai ales clauzele OUG 34/2014 și datele complete ale firmei).
+Textele sunt redactate agresiv în favoarea protecției Operatorului pentru tranzacțiile dintre utilizatori și pentru comenzile digitale Netopia, pe baza legislației române / UE aplicabile în 2026. **Drepturile imperative ale consumatorilor nu pot fi eliminate prin contract.** Pentru maximă siguranță, o verificare scurtă de către un avocat rămâne recomandată (mai ales datele firmei și fluxul exact de bifă la checkout).
